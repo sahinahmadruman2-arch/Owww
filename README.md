@@ -17,3 +17,8 @@ Enable GitHub Pages in **Settings → Pages → Deploy from a branch**, choose *
 Notes, collections and goals are stored in IndexedDB in this browser profile. Theme preference uses localStorage. The app has no backend, account, analytics or API and does not upload your content. Clearing browser/site data or switching devices can make local data unavailable. Export backups regularly.
 
 Built with vanilla HTML, CSS and JavaScript.
+
+## First-time setup
+- First visit asks whether you are new; choose **Yes** for the guided tutorial, **No** to skip this time, or **No, don't show the tutorial** to dismiss it permanently.
+- Use the **?** button in the top bar to replay the tutorial later.
+- The interface uses a dark animated theme and respects reduced-motion preferences.

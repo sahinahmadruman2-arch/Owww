@@ -1,24 +1,22 @@
-# Save in Second Brain
+# Noya Bari — Home Hub
 
-A calm, private personal knowledge workspace by **Always Ready**.
-
-## Publish
-Enable GitHub Pages in **Settings → Pages → Deploy from a branch**, choose **main** and **/(root)**. This is a static site; no build step is needed.
+A simple, responsive household dashboard for one home.
 
 ## Features
-- Quick notes, bookmarks and daily journal entries
-- Search, collections, tags, favorites, pins and sorting
-- Goal tracker, reusable templates and collection-based brain map
-- Recycle bin with restore and permanent delete
-- JSON backup and restore
-- Responsive layout, light/dark theme and focus mode
+- Household expenses and bill records
+- Shopping checklist
+- Home inventory
+- Maintenance records
+- Reminders
+- Home notes
+- Important phone contacts
+- JSON backup export
+- Responsive mobile navigation
 
-## Privacy
-Notes, collections and goals are stored in IndexedDB in this browser profile. Theme preference uses localStorage. The app has no backend, account, analytics or API and does not upload your content. Clearing browser/site data or switching devices can make local data unavailable. Export backups regularly.
+## Publish
+Enable GitHub Pages in **Settings → Pages → Deploy from a branch**, select **main** and **/(root)**. No build step is needed.
+
+## Privacy and storage
+This is a frontend-only static website. There is no backend, account, analytics, or API. Household data is stored in the browser's localStorage on the device where it is entered. It does not automatically sync to another phone or browser. Use the download button to export a JSON backup regularly. Anyone with access to the same browser profile may be able to view the saved data, so avoid storing sensitive information.
 
 Built with vanilla HTML, CSS and JavaScript.
-
-## First-time setup
-- First visit asks whether you are new; choose **Yes** for the guided tutorial, **No** to skip this time, or **No, don't show the tutorial** to dismiss it permanently.
-- Use the **?** button in the top bar to replay the tutorial later.
-- The interface uses a dark animated theme and respects reduced-motion preferences.

@@ -1,22 +1,22 @@
-# Noya Bari — Home Hub
+# Let's play in home — SOS
 
-A simple, responsive household dashboard for one home.
+A clean, responsive two-player version of the classic SOS paper game.
+
+## Play
+Open the published GitHub Pages site. Choose a board size (5×5, 7×7 or 10×10), select S or O, and tap an empty square. Players take turns. Every newly completed horizontal, vertical or diagonal SOS earns one point and keeps the scoring player's turn. The game ends when the board is full.
 
 ## Features
-- Household expenses and bill records
-- Shopping checklist
-- Home inventory
-- Maintenance records
-- Reminders
-- Home notes
-- Important phone contacts
-- JSON backup export
-- Responsive mobile navigation
+- Two players on one device
+- 5×5, 7×7 and 10×10 boards
+- SOS detection in horizontal, vertical and both diagonal directions
+- Counts multiple SOS lines created by one move
+- Extra turn after scoring
+- Undo last move, restart and score summary
+- Responsive layout, keyboard letter selection and reduced-motion support
+- No accounts, backend, APIs, libraries or external assets
 
-## Publish
-Enable GitHub Pages in **Settings → Pages → Deploy from a branch**, select **main** and **/(root)**. No build step is needed.
+## Publish with GitHub Pages
+In repository **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. The game is a single static `index.html` file.
 
-## Privacy and storage
-This is a frontend-only static website. There is no backend, account, analytics, or API. Household data is stored in the browser's localStorage on the device where it is entered. It does not automatically sync to another phone or browser. Use the download button to export a JSON backup regularly. Anyone with access to the same browser profile may be able to view the saved data, so avoid storing sensitive information.
-
-Built with vanilla HTML, CSS and JavaScript.
+## Notes
+The game runs entirely in the browser. It does not send or store player data.

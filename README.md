@@ -1,22 +1,25 @@
-# Let's play in home — SOS
+# The Guti
 
-A clean, responsive two-player version of the classic SOS paper game.
+A two-player local strategy game played on a 3 × 3 board.
 
-## Play
-Open the published GitHub Pages site. Choose a board size (5×5, 7×7 or 10×10), select S or O, and tap an empty square. Players take turns. Every newly completed horizontal, vertical or diagonal SOS earns one point and keeps the scoring player's turn. The game ends when the board is full.
+## How to play
+1. Each player takes turns placing three pieces on empty stops.
+2. After all six pieces are placed, players move one piece at a time along a connected line to a neighbouring stop.
+3. If the destination stop is occupied by the opponent, moving there captures that piece and your piece takes its place.
+4. Capture all three opponent pieces to win.
+
+Horizontal and vertical neighbouring stops are connected. Diagonal movement is connected only between a corner and the centre. You cannot move onto your own piece.
 
 ## Features
 - Two players on one device
-- 5×5, 7×7 and 10×10 boards
-- SOS detection in horizontal, vertical and both diagonal directions
-- Counts multiple SOS lines created by one move
-- Extra turn after scoring
-- Undo last move, restart and score summary
-- Responsive layout, keyboard letter selection and reduced-motion support
-- No accounts, backend, APIs, libraries or external assets
+- Nine stops on a 3 × 3 board
+- Placement and movement phases
+- Capture by moving onto an adjacent opponent piece
+- Undo, restart, turn indicators and piece counters
+- Responsive mobile-first layout and motion-reduction support
+- No backend, accounts, APIs, libraries or external assets
 
 ## Publish with GitHub Pages
-In repository **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. The game is a single static `index.html` file.
+In repository **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. The game is a single static index.html file.
 
-## Notes
 The game runs entirely in the browser. It does not send or store player data.
